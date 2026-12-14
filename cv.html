@@ -1,110 +1,102 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bienvenue sur mon site" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/jpg" href="media/logo_CD.jpg" />
-    <title>Thomas Lucas</title>
-  </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <div id="mainHeader">
-        <div id="banner">
-          <img src="media/logo-black.png" alt="logo">
-        </div>
-      </div>
-    </header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Acceuil&ensp;</a>
-        </li>
-        <li>
-          <a href="about.html">À propos&ensp;</a>
-        </li>
-        <li><a href="cv.html">CV&ensp;</a>
-        </li>
-        <li><a href="contact.html">Contacts&ensp;</a>
-        </li>
-        <!-- <li>
-          <a href="index.html"> FR. &ensp;</a>
-          <ul class="sous">
-            <li><a href ="index_eng.html"> &nbsp ENG. </a></li>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV · Thomas Lucas</title>
+  <meta name="description" content="Parcours de Thomas Lucas : expériences, formation et publications.">
+  <meta property="og:title" content="CV · Thomas Lucas">
+  <meta property="og:description" content="Parcours de Thomas Lucas : expériences, formation et publications.">
+  <link rel="icon" type="image/png" href="media/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Thomas Lucas</a>
+    <nav aria-label="Navigation principale"><ul><li><a href="index.html#creations">Créations</a></li><li><a href="about.html">À propos</a></li><li><a href="cv.html" aria-current="page">CV</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </header>
+  <main>
+
+    <section class="article cv">
+      <header class="article-tete">
+        <p class="label">Curriculum vitæ</p>
+        <h1>Parcours</h1>
+        <p class="chapo">Compositeur, designer sonore et docteur en informatique musicale, fondateur de La Cabane Sonique. Je conçois des dispositifs numériques pour la création musicale et j'anime des ateliers de musiques électroniques pour tous les publics.</p>
+      </header>
+      <div class="article-corps">
+        <div>
+          <h2>Expériences</h2>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2024 – auj.</p>
+            <div><h3>Fondateur, concepteur de dispositifs pédagogiques</h3><p class="cv-lieu"><a href="https://lacabanesonique.com">La Cabane Sonique</a>, Paris</p><ul><li>Création de l'association, pilotage et suivi des projets</li><li>Conception de dispositifs pédagogiques et d'installations sonores interactives (Arduino, web, Live)</li><li>Ateliers de création musicale, notamment dans les quartiers prioritaires de Paris</li><li>Conception et développement des sites internet de l'association</li></ul></div>
+          </div>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2012 – auj.</p>
+            <div><h3>Compositeur et designer sonore</h3><p class="cv-lieu">Artiste-auteur, Paris</p><ul><li>Composition, design sonore et bruitage pour le cinéma d'animation, dont <a href="sphere.html"><em>Sphères</em></a> (sélection officielle, Festival d'Annecy 2022)</li><li>Composition et montage son pour des films institutionnels (Linkup, Groupe Bel, Pariseine, Stef)</li><li>Composition, mixage et interprétation de musiques actuelles (Kobe Lukas, Futur Épisode, Vova)</li></ul></div>
+          </div>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2023 – 2024</p>
+            <div><h3>Ingénieur de recherche</h3><p class="cv-lieu">Institut Jean Le Rond d'Alembert, Sorbonne Université</p><ul><li>Interfaces musicales interactives pour le contrôle de la synthèse vocale</li><li>Séquençage syllabique d'échantillons vocaux (<a href="https://github.com/ChorusDigitalis/voks">Voks</a>) et études perceptives</li><li>Développement et maintenance de <a href="https://github.com/CantorDigitalis/CantorDigitalis2.1">Cantor Digitalis</a> et du site Chorus Digitalis</li></ul></div>
+          </div>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2018 – 2022</p>
+            <div><h3>Doctorant, ingénieur R&amp;D</h3><p class="cv-lieu">Sorbonne Université et Puce Muse (projet FEDER SMAC)</p><ul><li>Conception et développement de <a href="mono-replay.html">Mono-Replay</a>, logiciel d'interprétation expressive de musiques enregistrées</li><li>Évaluations d'interfaces ; communications à JIM 2020 et NIME 2021</li></ul></div>
+          </div>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2017 – 2018</p>
+            <div><h3>Professeur de mathématiques en lycée</h3><p class="cv-lieu">Académie de Créteil</p><ul><li>De la seconde à la terminale (ES, STMG), professeur principal, atelier Python</li></ul></div>
+          </div>
+          <h2>Formation</h2>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2022</p>
+            <div><h3>Doctorat en informatique musicale</h3><p class="cv-lieu">Sorbonne Université</p><ul><li>Thèse : <em>Mono-Replay, une application pour animer la musique sur support : conception, développement et évaluation</em></li></ul></div>
+          </div>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2017</p>
+            <div><h3>Master de musicologie</h3><p class="cv-lieu">Université Paris 8</p><ul></ul></div>
+          </div>
+          
+          <div class="cv-entree">
+            <p class="cv-dates">2014</p>
+            <div><h3>Diplôme d'ingénieur en acoustique et capteurs</h3><p class="cv-lieu">ENSIM, Le Mans, dont un semestre Erasmus à la Czech Technical University in Prague</p><ul></ul></div>
+          </div>
+          <h2>Publications choisies</h2>
+          <ul class="publis">
+            <li><strong>La diffusion des instruments chanteurs et l'éveil électroacoustique.</strong> T. Lucas, C. d'Alessandro. <em>Actes des RNRM 2025</em>.</li>
+            <li><strong>Mono-Replay: a software tool for digitized sound animation.</strong> T. Lucas, C. d'Alessandro, S. de Laubier. <em>NIME 2021</em>, Shanghai.</li>
+            <li><strong>A Singing Toolkit: Gestural Control of Voice Synthesis, Voice Samples and Live Voice.</strong> D. H. Molina-Villota, C. d'Alessandro, G. Locqueville, T. Lucas. <em>CMMR 2023</em>, Tokyo.</li>
           </ul>
-        </li> -->
-      </ul>
-    </nav>
-    <div class="mainText">
-      <div class="descriptionCV">
-        <h1>Profil</h1>
-        <h3>Passionné par les arts numériques je développe des outils informatiques pour la création musicale. Titulaire d’un doctorat dans le domaine je suis aussi compositeur et designer sonore.</h3>
-        <br>
-        <h2>Expériences professionnelles</h2>
-        <p>
-        <b>Chercheur post-doctoral</b> - Sorbonne Université - 2023/2024
-        <br>
-
-        <ul>
-        <li>Études perceptives sur différents algorithmes de correction de hauteur</li>
-        <li>Étiquetage d’échantillons vocaux pour le contrôle rythmique du logiciel <a href="https://github.com/ChorusDigitalis/voks">Voks</a></li>
-        <li>Développement et maintenance du logiciel <a href="https://github.com/CantorDigitalis/CantorDigitalis2.1"> Cantor Digitalis 2.1</a></li>
-        <li>Développement du site web <a href="http://chorus-digitalis.lam.jussieu.fr/">http://chorus-digitalis.lam.jussieu.fr/</a></li>
-        <ul>
-
-        <br>
-
-        <b>Artiste-auteur</b> - Paris - 2017/Aujourd’hui
-        <br>
-
-        <ul>
-        <li>Composition de musiques pour des films institutionnels (Pariseine, Groupe Bel, Stef…)</li>
-        <li>Design sonore et composition de la bande originale du court métrage <a href="https://www.annecyfestival.com/le-festival/competition/fiche-film:film-20221677">Sphères</a> (Sélection officielle du Festival d’Annecy 2022)</li>
-        <li>Composition et mixage d’un EP de musique actuelle sous le pseudonyme Kobe Lukas</li>
-        <ul>
-
-        <br>
-
-        <b>Ingénieur en recherche et développement</b> - Puce Muse - 2018/2022
-        <br>
-        <ul>
-        <li>Conception et développement d'interfaces expressives pour le contrôle de musiques enregistrées</li>
-        <li>Évaluations qualitatives et quantitatives d'interfaces audio interactives</li>
-        <li>Participations aux conférences JIM 2020, NIME 2021 et JJCAAS2020</li>
-        <ul>
-
-        <br>
-         <b>Professeur de mathématiques en lycée</b> - Académie de Créteil 2017 - 2018
-        <br>
-        <ul>
-        <li>Professeur pour les classes de 2nd, première ES et terminale ES et STMG</li>
-        <li>Animation d'un atelier Python pour initier les élèves aux concepts de programmation et aux compétences en résolution de problèmes</li>
-        <li>Professeur principal pour une classe de première ES et terminale STMG</li>
-        <ul>
-        <br>
-        <br>
-        <h2>Diplômes</h2>
-        <b>Doctorat en Informatique Musicale</b> - Sorbonne Université - 2022
-        <br>
-        <b>Master en Musiccologie</b> - Université Paris 8 - 2017
-        <br>
-        <b>Diplôme d'Ingénieur en Acoustique et Capteurs</b> - École Nationale d'Ingénieurs du Mans - 2014
-
-        <br>
-        <br>
-        <h2>Compétences techniques</h2>
-        <ul>
-        <li>Max/MSP</li>
-        <li>Pure Data</li>
-        <li>HTML/CSS</li>
-        <li>Javascript</li>
-        <li>Ableton Live</li>
-        <li>C++</li>
-        <li>Python</li>
-        <ul>
+        </div>
+        <aside class="fiche">
+          <h3 class="label">Compétences</h3>
+          <ul class="roles"><li>Composition</li><li>Design sonore</li><li>Mixage</li><li>Médiation musicale</li><li>Animation d'ateliers</li><li>Lutherie numérique</li><li>Installations sonores</li><li>Évaluation d'interfaces</li><li>Pédagogie</li><li>Gestion de projet</li><li>Développement web</li></ul>
+          <h3 class="label">Outils</h3>
+          <ul class="roles"><li>Ableton Live</li><li>Max/MSP et Pure Data</li><li>Arduino</li><li>JavaScript, HTML et CSS</li><li>C++ et Python</li></ul>
+          <h3 class="label">Langues</h3>
+          <ul class="roles"><li>Français, langue maternelle</li><li>Anglais courant</li><li>Allemand, notions</li></ul>
+        </aside>
       </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p class="footer-nom">Thomas Lucas</p>
+      <p>Artiste sonore · Compositeur · Designer sonore</p>
     </div>
-  </body>
+    <div>
+      <p><a href="mailto:thomas_lucas@live.fr">thomas_lucas@live.fr</a></p>
+      <p><a href="https://lacabanesonique.com">La Cabane Sonique</a> · <a href="https://soundcloud.com/kobelulu">Kobé Lulu</a></p>
+    </div>
+  </footer>
+</body>
 </html>
-

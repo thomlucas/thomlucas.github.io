@@ -1,63 +1,58 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta charset="utf-8" />
-    <meta name="description" content="Bienvenue sur mon site" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/jpg" href="media/logo_CD.jpg" />
-    <title>À propos</title>
-  </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <div id="mainHeader">
-        <div id="banner">
-          <img src="media/logo-black.png" alt="logo">
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos · Thomas Lucas</title>
+  <meta name="description" content="Artiste sonore, ingénieur acousticien et docteur en informatique musicale, cofondateur de La Cabane Sonique.">
+  <meta property="og:title" content="À propos · Thomas Lucas">
+  <meta property="og:description" content="Artiste sonore, ingénieur acousticien et docteur en informatique musicale, cofondateur de La Cabane Sonique.">
+  <meta property="og:image" content="https://thomlucas.github.io/media/portfolio/portrait.jpg">
+  <link rel="icon" type="image/png" href="media/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Thomas Lucas</a>
+    <nav aria-label="Navigation principale"><ul><li><a href="index.html#creations">Créations</a></li><li><a href="about.html" aria-current="page">À propos</a></li><li><a href="cv.html">CV</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </header>
+  <main>
+
+    <section class="article apropos">
+      <header class="article-tete">
+        <p class="label">À propos</p>
+        <h1>Thomas Lucas</h1>
+      </header>
+      <div class="apropos-grille">
+        <figure class="apropos-img"><img src="media/portfolio/portrait.jpg" alt="Portrait de Thomas Lucas"></figure>
+        <div class="prose">
+          <p>Je suis artiste sonore, ingénieur acousticien et docteur en informatique musicale. Je suis également cofondateur de La Cabane Sonique, une association qui développe des projets de création sonore, de médiation culturelle et d&#x27;expérimentation autour des technologies interactives.</p><p>Ma pratique se situe à la rencontre de la création artistique, de la recherche et du design d&#x27;expériences sonores. Je conçois des installations, des performances immersives et des dispositifs participatifs qui invitent à écouter, explorer et créer collectivement.</p><p>En parallèle, je développe une pratique de DJ et de beatmaker sous le nom de Kobé Lulu, où j&#x27;explore une écriture plus rythmique et orientée vers le live.</p>
+          <h2>Parcours</h2>
+          <p>Ingénieur acousticien de formation (ENSIM, Le Mans), j'ai d'abord travaillé au Laboratoire d'Océanographie de Villefranche-sur-Mer, où je mettais en œuvre des hydrophones sur des robots sous-marins autonomes. J'ai ensuite suivi un master recherche et création à l'Université Paris 8 pour me spécialiser en informatique musicale.</p>
+          <p>J'ai poursuivi par une thèse à Sorbonne Université, au sein de l'équipe Lutherie, Acoustique, Musique de l'Institut Jean Le Rond d'Alembert, sous la direction de Christophe d'Alessandro et en partenariat avec Puce Muse. J'y ai conçu, développé et évalué un instrument numérique, <a href="mono-replay.html">Mono-Replay</a>. J'ai ensuite été ingénieur de recherche dans le même laboratoire, sur le contrôle gestuel de la synthèse vocale.</p>
+          <p>Côté musique, j'ai suivi pendant huit ans la classe de percussion d'Alain Huteau au Conservatoire à Rayonnement Régional de Cergy, avant de composer et chanter dans de nombreux groupes de musiques actuelles. Je compose aussi pour le cinéma d'animation et le film institutionnel.</p>
         </div>
+        <aside class="fiche">
+          <h3 class="label">Activités</h3>
+          <ul class="roles"><li>Artiste sonore</li><li>Compositeur</li><li>Ingénieur acousticien</li><li>Docteur en informatique musicale</li><li>DJ / beatmaker (Kobé Lulu)</li><li>Cofondateur de La Cabane Sonique</li></ul>
+          <h3 class="label">Collaborations</h3>
+          <ul class="roles"><li>Ville de Paris</li><li>La Cabane Sonique</li><li>Clubhouse Paris Est</li><li>Fabrication Maison</li><li>Collège Georges Rouault</li><li>Le Château Éphémère</li><li>DAC de La Réunion</li><li>Ville de Saint-Benoît</li></ul>
+        </aside>
       </div>
-    </header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Acceuil&ensp;</a>
-        </li>
-        <li>
-          <a href="about.html">À propos&ensp;</a>
-        </li>
-        <li><a href="cv.html">CV&ensp;</a>
-        </li>
-        <li><a href="contact.html">Contacts&ensp;</a>
-        </li>
-        <!-- <li>
-          <a href="index.html"> FR. &ensp;</a>
-          <ul class="sous">
-            <li><a href ="index_eng.html"> &nbsp ENG. </a></li>
-          </ul>
-        </li> -->
-      </ul>
-    </nav>
-    <div class="mainText">
-      <div class="descriptionArticle">
-        <h1>Qui suis-je?</h1>
-        <h3>Développeur, compositeur et designer sonore je  conçois des instruments de musique numériques.</h3>
-        <br>
-        <img src="media/metaxu.jpg" align="left" width="300px"/>
-        <br>
-        <h2>Développeur:</h2>
-        <p>Ingénieur acousticien de formation j'ai travaillé plusieurs années au Laboratoire d'Océangraphie de Villefranche-sur-Mer. J'étais responsable de la mise en oeuvre d'hydrophones sur des robots autonomes sous marins. 
-        J'ai ensuite intégrer un master recherche et création à Paris 8 dans le but de me spécialiser dans le domaine de l'informatique musical. Suite à l'obtention du master j'ai continué en thèse à Sorbonne Université au sein de l'Équipe Lutherie Acoustique Musique de l'Institut Jean Le Rond d'Alembert. 
-        Durant ce travail de thèse j'ai conçu, développé et évalué un instrument de musique numérique : MonoReplay. Ce travail a été réalisé en partenariat avec la troupe de spectacle Puce Muse et fut encadré par le directeur de recherche au CNRS Christophe d'Alessandro.
-        J'ai ensuite poursuivi en tant qu'ingénieur de recherche au sein du même laboratoire pour cette fois ci développer des outils de synthèse vocale. 
-        </p>
-        <br>
-        <h2>Compositeur:</h2> 
-        <p> Élève au Conservatoire à Rayonnement Régional de Cergy j'ai suivi pendant 8 ans l'enseignement de la classe de Percussion de Alain Huteau. J'ai ensuite intégré de nombreux groupes de musiques actuelles en tant que compositeur et chanteur. Aujourd'hui je compose de la musique électronique pour des films d'animations institutionnels. Je produis aussi de la musique seul sous le pseudonyme de Kobe Lukas. J'ai entièrement composé et mixé un premier EP "Direction Sud" sorti en 2023.
-        </p>
-
-
-        </p>
-      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p class="footer-nom">Thomas Lucas</p>
+      <p>Artiste sonore · Compositeur · Designer sonore</p>
     </div>
-  </body>
+    <div>
+      <p><a href="mailto:thomas_lucas@live.fr">thomas_lucas@live.fr</a></p>
+      <p><a href="https://lacabanesonique.com">La Cabane Sonique</a> · <a href="https://soundcloud.com/kobelulu">Kobé Lulu</a></p>
+    </div>
+  </footer>
+</body>
 </html>
-

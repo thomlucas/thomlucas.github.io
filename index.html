@@ -1,147 +1,170 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta charset="utf-8" />
-    <meta name="description" content="Bienvenue sur mon site" />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/jpg" href="media/logo_CD.jpg" />
-    <title>Thomas Lucas</title>
-  </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <div id="mainHeader">
-        <div id="banner">
-          <img src="media/logo-black.png" alt="logo">
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thomas Lucas · artiste sonore et compositeur</title>
+  <meta name="description" content="Thomas Lucas, artiste sonore, compositeur et designer sonore. Installations, performances immersives, ateliers et instruments numériques.">
+  <meta property="og:title" content="Thomas Lucas · artiste sonore et compositeur">
+  <meta property="og:description" content="Thomas Lucas, artiste sonore, compositeur et designer sonore. Installations, performances immersives, ateliers et instruments numériques.">
+  <meta property="og:image" content="https://thomlucas.github.io/media/portfolio/couverture.jpg">
+  <link rel="icon" type="image/png" href="media/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Thomas Lucas</a>
+    <nav aria-label="Navigation principale"><ul><li><a href="index.html#creations">Créations</a></li><li><a href="about.html">À propos</a></li><li><a href="cv.html">CV</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </header>
+  <main>
+
+    <section class="hero">
+      <div class="hero-texte">
+        <p class="label">Artiste sonore · Compositeur · Designer sonore</p>
+        <h1>Thomas Lucas</h1>
+        <p class="chapo">Je conçois des installations, des performances immersives et des dispositifs participatifs qui invitent à écouter, explorer et créer collectivement.</p>
+        <p>Ingénieur acousticien, docteur en informatique musicale et cofondateur de <a href="https://lacabanesonique.com">La Cabane Sonique</a>. Je joue aussi comme DJ et beatmaker sous le nom de Kobé Lulu.</p>
+        <p class="hero-liens"><a class="bouton" href="#creations">Voir les créations</a> <a class="lien" href="about.html">À propos</a></p>
+      </div>
+      <figure class="hero-img"><img src="media/portfolio/couverture.jpg" alt="Thomas Lucas"></figure>
+    </section>
+
+    <section class="section" id="creations">
+      
+      <div class="groupe" id="recherche">
+        <header class="groupe-tete"><h2>Recherche et création</h2><p>Instruments numériques, installations interactives et lutherie.</p></header>
+        <div class="grille">
+      <a class="carte" href="bestiaire.html">
+        <div class="carte-img"><img src="media/portfolio/bestiaire-1.jpg" alt="" loading="lazy"></div>
+        <p class="label">01 · Installation sonore interactive · 2026</p>
+        <h3>Le Bestiaire des Chimères</h3>
+        <p>Le Bestiaire des Chimères est une installation sonore interactive réalisée à partir d&#x27;une cartographie imaginaire conçue avec des collégien·nes du 19ᵉ arrondissement de Paris.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="mono-replay.html">
+        <div class="carte-img"><img src="media/portfolio/mono-replay-p131.jpg" alt="" loading="lazy"></div>
+        <p class="label">02 · Instrument numérique · thèse de doctorat · 2018–2022</p>
+        <h3>Mono-Replay</h3>
+        <p>Mono-Replay est une application qui permet de jouer une musique enregistrée comme on joue d&#x27;un instrument.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="cantor-digitalis.html">
+        <div class="carte-img"><img src="https://chorus-digitalis.lam.jussieu.fr/media/interface-cantordigitalis.png" alt="" loading="lazy"></div>
+        <p class="label">03 · Synthèse vocale performative · contributeur · 2023–2024</p>
+        <h3>Cantor Digitalis</h3>
+        <p>Un instrument chanteur : une voix de synthèse que l&#x27;on joue en temps réel avec une tablette graphique. J&#x27;ai contribué à son développement.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="cite-cabane.html">
+        <div class="carte-img"><img src="media/portfolio/cite-cabane-1.jpg" alt="" loading="lazy"></div>
+        <p class="label">04 · Installation sonore participative · 2025</p>
+        <h3>Cité Cabane</h3>
+        <p>Cité Cabane est le projet de fin d&#x27;études de Lisa Zins, auquel j&#x27;ai collaboré.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
         </div>
       </div>
-    </header>
-
-    <nav>
-      <ul>
-        <li><a href="index.html">Accueil&ensp;</a>
-        </li>
-        <li>
-          <a href="about.html">À propos&ensp;</a>
-        </li>
-        <li><a href="cv.html">CV&ensp;</a>
-        </li>
-        <li><a href="contact.html">Contacts&ensp;</a>
-        </li>
-        <!-- <li>
-          <a href="index.html"> FR. &ensp;</a>
-          <ul class="sous">
-            <li><a href ="index_eng.html"> &nbsp ENG. </a></li>
-          </ul>
-        </li> -->
-      </ul>
-    </nav>
-    <div class="subnavText">
-      <p>Je suis compositeur et créateur d'instruments numériques,</p>
-      <p>Bienvenue sur mon site :</p>
-    </div>
-
-
-
-
-    <div class="mainText">
-      <aside id=news>
-        <div class= "wrapper">
-
-          <div class="newsArticlecontainer">
-            <a href="eveil.html">
-            <img src="media/eveil-1.jpg" alt="tedx"  class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Atelier d'éveil électroacoustique pour les enfants de 2 à 12 ans</div>
-            </div>
-            </a>
-          </div>
-
-          <div class="newsArticlecontainer">
-            <a href="pause-these.html">
-            <img src="media/pause-these.jpg" alt="tedx"  class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Présentation de mes travaux sur France Musique</div>
-            </div>
-            </a>
-          </div>
-
-
-          <div class="newsArticlecontainer">
-            <a href="tedx.html">
-            <img src="media/tedx.jpg" alt="tedx"  class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Participation à un TEDX Talks à Marseille en 2022</div>
-            </div>
-            </a>
-          </div>
-
-
-          <div class="newsArticlecontainer">
-            <a href="sphere.html"> <img src="media/spheres.jpg" alt="spheres" class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Composition pour le film "Sphères" sélectionné au Festival d'Annecy 2022</div>
-            </div>
-            </a>
-          </div>
-
-          <div class="newsArticlecontainer">
-            <a href="vasle.html">
-            <img src="media/vasle.jpg" alt="vasle"  class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Démonstration du logiciel MonoReplay à Sorbonne Université</div>
-            </div>
-            </a>
-          </div>
-
-          <div class="newsArticlecontainer">
-            <a href="mi4.html">
-            <img src="media/mi4.jpg" alt="mi4" class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Démonstartion du logiciel Mono-Replay pour la conférence "NIME2020"</div>
-            </div>
-            </a>
-          </div>
-
-          <div class="newsArticlecontainer">
-            <a href="bright.html">
-            <img src="media/bright.jpg" alt="bright" class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Composition et mixage de musique sous le pseudonyme Kobe Lukas</div>
-            </div>
-            </a>
-          </div>
-
-          <div class="newsArticlecontainer">
-            <a href="pariseine.html">
-            <img src="media/pariseine.jpg" alt="pariseine"  class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Composition d'une musique pour l'agence immobilière Pariseine</div>
-            </div>
-          </a>
-          </div>
-
-          <div class="newsArticlecontainer">
-            <a href="pssst.html">
-            <img src="media/pssst.jpg" alt="pssst" class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Composition d'une musique pour le magazine culturel Pssst!</div>
-            </div>
-            </a>
-          </div>
-
-          <div class="newsArticlecontainer">
-            <a href="toy.html">
-            <img src="media/toy.jpg" alt="toy" class="newsArticleimage" width="100%">
-            <div class="newsArticlemiddle">
-              <div class="newsArticletext">Projet de réemploi de jouets électroniques en controleur MIDI"</div>
-            </div>
-            </a>
-          </div>
+      <div class="groupe" id="composition">
+        <header class="groupe-tete"><h2>Composition et création musicale</h2><p>Spectacles immersifs, musique à l&#x27;image et projets musicaux.</p></header>
+        <div class="grille">
+      <a class="carte" href="somin-do-lo.html">
+        <div class="carte-img"><img src="media/portfolio/somin-do-lo-1.jpg" alt="" loading="lazy"></div>
+        <p class="label">05 · Conte réunionnais immersif · 2026 · création en cours</p>
+        <h3>Somin do lo</h3>
+        <p>Somin do lo est un conte réunionnais immersif pour toute la famille.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="ravine-sonique.html">
+        <div class="carte-img"><img src="media/portfolio/ravine-sonique-1.jpg" alt="" loading="lazy"></div>
+        <p class="label">06 · Concert immersif · 2025</p>
+        <h3>Ravine Sonique</h3>
+        <p>Ravine Sonique est une expérience sonore immersive de 40 minutes inspirée des paysages de l&#x27;île de La Réunion.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="sphere.html">
+        <div class="carte-img"><img src="media/spheres.jpg" alt="" loading="lazy"></div>
+        <p class="label">07 · Musique de film d&#x27;animation · 2022</p>
+        <h3>Sphères</h3>
+        <p>Bande originale et bruitages du court métrage d&#x27;animation d&#x27;Anaïs Chic, sélectionné au Festival d&#x27;Annecy 2022.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="composition-pub.html">
+        <div class="carte-img"><img src="media/pariseine.jpg" alt="" loading="lazy"></div>
+        <p class="label">08 · Musiques originales · Films de commande · 2020–2026</p>
+        <h3>Composition pour la pub</h3>
+        <p>Musiques originales pour des films de commande : Île de La Réunion Tourisme, la carte de vœux de Pariseine et le magazine culturel Pssst!</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="kobe-lulu.html">
+        <div class="carte-img"><img src="media/portfolio/kobe-lulu-bar.jpg" alt="" loading="lazy"></div>
+        <p class="label">09 · DJ et producteur · projet musical · en cours</p>
+        <h3>Kobé Lulu</h3>
+        <p>DJ et producteur aux sets percussifs et hybrides, Kobé Lulu est issu de la scène électronique indépendante parisienne.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="bright.html">
+        <div class="carte-img"><img src="media/bright.jpg" alt="" loading="lazy"></div>
+        <p class="label">10 · EP sous le nom Kobe Lukas · 2023</p>
+        <h3>Direction Sud</h3>
+        <p>Écriture, composition, enregistrement et mixage d&#x27;un EP de six titres, sorti sur les plateformes en 2023.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
         </div>
-      </aside>
+      </div>
+      <div class="groupe" id="transmission">
+        <header class="groupe-tete"><h2>Transmission</h2><p>Ateliers, médiation et création d&#x27;une structure.</p></header>
+        <div class="grille">
+      <a class="carte" href="la-cabane-sonique.html">
+        <div class="carte-img"><img src="media/cabane/jam-electronique-1.jpg" alt="" loading="lazy"></div>
+        <p class="label">11 · Création d&#x27;une structure · Depuis 2024</p>
+        <h3>La Cabane Sonique</h3>
+        <p>Une association que j&#x27;ai cofondée pour porter des projets de création sonore, de médiation culturelle et d&#x27;expérimentation autour des technologies interactives.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="compose-ta-cabane.html">
+        <div class="carte-img"><img src="media/portfolio/compose-1.jpg" alt="" loading="lazy"></div>
+        <p class="label">12 · Atelier de création sonore interactive · 2025</p>
+        <h3>Compose ta Cabane !</h3>
+        <p>Co-développé avec Lisa Zins, Compose ta Cabane invite les participant·es à construire une cabane en collage avant de lui donner une dimension sonore grâce à un dispositif électronique interactif.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="compose-ta-fleur.html">
+        <div class="carte-img"><img src="media/cabane/compose-ta-fleur-atelier-3.jpg" alt="" loading="lazy"></div>
+        <p class="label">13 · Atelier de fabrication et de jeu musical · La Cabane Sonique</p>
+        <h3>Compose ta fleur !</h3>
+        <p>Chaque participant·e fabrique une fleur aux pétales conducteurs, qui devient une touche d&#x27;un contrôleur MIDI géant joué à plusieurs.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="eveil.html">
+        <div class="carte-img"><img src="media/cabane/eveil-couverture.jpg" alt="" loading="lazy"></div>
+        <p class="label">14 · Atelier dès 7 ans · La Cabane Sonique</p>
+        <h3>Éveil électroacoustique</h3>
+        <p>Atelier d&#x27;initiation à la musique électronique, sans écrans, pour les enfants à partir de 7 ans.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+      <a class="carte" href="dans-ma-tete.html">
+        <div class="carte-img"><img src="media/portfolio/dans-ma-tete-1.jpg" alt="" loading="lazy"></div>
+        <p class="label">15 · Ateliers de création de podcast · 2025</p>
+        <h3>Dans ma tête</h3>
+        <p>Dans ma tête accompagne les membres du Clubhouse Paris Est dans la création de leurs propres podcasts, de l&#x27;écriture au montage, en passant par l&#x27;enregistrement, la prise de son en balade et la création d&#x27;ambiances avec des synthétiseurs.</p>
+        <span class="carte-plus">Découvrir →</span>
+      </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p class="footer-nom">Thomas Lucas</p>
+      <p>Artiste sonore · Compositeur · Designer sonore</p>
     </div>
-  </body>
+    <div>
+      <p><a href="mailto:thomas_lucas@live.fr">thomas_lucas@live.fr</a></p>
+      <p><a href="https://lacabanesonique.com">La Cabane Sonique</a> · <a href="https://soundcloud.com/kobelulu">Kobé Lulu</a></p>
+    </div>
+  </footer>
+</body>
 </html>
-
