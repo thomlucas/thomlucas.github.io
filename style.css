@@ -202,3 +202,8 @@ figcaption:empty { display: none; }
 .groupe-tete { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem 2rem; flex-wrap: wrap; padding-bottom: 1rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--encre); }
 .groupe-tete h2 { font: 500 2.6rem/1.05 var(--titre); }
 .groupe-tete p { color: var(--gris); font-size: .95rem; }
+
+/* ---------- Lecteur SoundCloud ---------- */
+.son { margin: 4rem 0 2rem; max-width: 900px; }
+.son p { color: var(--gris); margin-bottom: 1rem; }
+.son iframe { width: 100%; border: 0; }
